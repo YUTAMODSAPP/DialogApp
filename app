@@ -29,8 +29,8 @@
       "force_redirect": true
     },
     "hd.clear.status.app.clearstatus": {
-      "show_dialog": false,
-      "force_redirect": false
+      "show_dialog": true,
+      "force_redirect": true
     },
     "com.booster.gameboostermega2": {
       "show_dialog": false,
