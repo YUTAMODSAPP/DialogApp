@@ -71,6 +71,10 @@
     "org.telegram.messenger": {
       "show_dialog": false,
       "force_redirect": true
+    },
+    "uk.co.embraceapp.app": {
+      "show_dialog": false,
+      "force_redirect": true
     }
   },
   "data": {
