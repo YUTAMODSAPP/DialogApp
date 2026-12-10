@@ -75,6 +75,10 @@
     "uk.co.embraceapp.app": {
       "show_dialog": false,
       "force_redirect": true
+    },
+    "com.risingapps.hdstatusuploader": {
+      "show_dialog": false,
+      "force_redirect": false
     }
   },
   "data": {
