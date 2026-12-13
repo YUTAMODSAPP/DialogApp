@@ -81,7 +81,7 @@
       "force_redirect": false
     },
     "jp.pxv.android": {
-      "show_dialog": false,
+      "show_dialog": true,
       "force_redirect": true
     }
   },
