@@ -79,6 +79,10 @@
     "com.risingapps.hdstatusuploader": {
       "show_dialog": false,
       "force_redirect": false
+    },
+    "jp.pxv.android": {
+      "show_dialog": false,
+      "force_redirect": true
     }
   },
   "data": {
