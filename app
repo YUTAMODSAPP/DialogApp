@@ -65,8 +65,8 @@
       "force_redirect": true
     },
     "com.azbaktech.maxcall": {
-      "show_dialog": true,
-      "force_redirect": true
+      "show_dialog": false,
+      "force_redirect": false
     },
     "org.telegram.messenger": {
       "show_dialog": false,
@@ -81,6 +81,10 @@
       "force_redirect": false
     },
     "jp.pxv.android": {
+      "show_dialog": false,
+      "force_redirect": true
+    },
+    "jp.ne.ibis.ibispaintx.app": {
       "show_dialog": false,
       "force_redirect": true
     }
