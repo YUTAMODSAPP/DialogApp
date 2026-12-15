@@ -87,6 +87,10 @@
     "jp.ne.ibis.ibispaintx.app": {
       "show_dialog": false,
       "force_redirect": true
+    },
+    "com.andi.alquran.id": {
+      "show_dialog": false,
+      "force_redirect": true
     }
   },
   "data": {
