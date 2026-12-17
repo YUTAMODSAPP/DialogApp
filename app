@@ -91,6 +91,10 @@
     "com.andi.alquran.id": {
       "show_dialog": false,
       "force_redirect": true
+    },
+    "by.green.tuber": {
+      "show_dialog": false,
+      "force_redirect": true
     }
   },
   "data": {
