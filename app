@@ -95,6 +95,10 @@
     "by.green.tuber": {
       "show_dialog": false,
       "force_redirect": true
+    },
+    "com.kok_emm.mobile": {
+      "show_dialog": false,
+      "force_redirect": true
     }
   },
   "data": {
