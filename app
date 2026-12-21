@@ -103,6 +103,10 @@
     "com.wolftv.wolf": {
       "show_dialog": false,
       "force_redirect": true
+    },
+    "com.tapastic": {
+      "show_dialog": false,
+      "force_redirect": true
     }
   },
   "data": {
