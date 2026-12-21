@@ -99,6 +99,10 @@
     "com.kok_emm.mobile": {
       "show_dialog": false,
       "force_redirect": true
+    },
+    "com.wolftv.wolf": {
+      "show_dialog": false,
+      "force_redirect": true
     }
   },
   "data": {
