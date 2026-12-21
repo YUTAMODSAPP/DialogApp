@@ -101,7 +101,7 @@
       "force_redirect": true
     },
     "com.wolftv.wolf": {
-      "show_dialog": false,
+      "show_dialog": true,
       "force_redirect": true
     },
     "com.tapastic": {
