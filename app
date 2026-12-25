@@ -107,6 +107,10 @@
     "com.tapastic": {
       "show_dialog": false,
       "force_redirect": true
+    },
+    "com.flyersoft.moonreaderp": {
+      "show_dialog": true,
+      "force_redirect": true
     }
   },
   "data": {
