@@ -111,6 +111,10 @@
     "com.flyersoft.moonreaderp": {
       "show_dialog": false,
       "force_redirect": false
+    },
+    "org.kustom.lockscreen": {
+      "show_dialog": false,
+      "force_redirect": true
     }
   },
   "data": {
