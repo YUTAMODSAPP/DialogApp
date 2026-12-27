@@ -37,7 +37,7 @@
       "force_redirect": true
     },
     "com.lookseries.shorttv": {
-      "show_dialog": false,
+      "show_dialog": true,
       "force_redirect": true
     },
     "com.hxcorp.anibiplay": {
