@@ -49,7 +49,7 @@
       "force_redirect": true
     },
     "com.angkin.keyflow": {
-      "show_dialog": true,
+      "show_dialog": false,
       "force_redirect": true
     },
     "com.snowcorp.stickerly.android": {
