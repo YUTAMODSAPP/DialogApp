@@ -61,7 +61,7 @@
       "force_redirect": false
     },
     "com.wsanime.app": {
-      "show_dialog": true,
+      "show_dialog": false,
       "force_redirect": true
     },
     "com.azbaktech.maxcall": {
